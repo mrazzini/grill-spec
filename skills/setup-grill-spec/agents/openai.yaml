@@ -1,0 +1,5 @@
+interface:
+  display_name: "Set up Grill Spec"
+  short_description: "Find your competitors and write the project settings"
+policy:
+  allow_implicit_invocation: false

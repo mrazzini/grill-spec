@@ -27,8 +27,8 @@ When the setup names a branch, create it before the first file changes. It holds
 
 ## The interview
 
-Hold it in the language the setup names. Ask **one question at a time**, in dependency order, and
-wait for the answer. Each question carries:
+Hold it in the language the setup names. Ask **one question at a time**, in dependency order. It
+is the last line of your message: end your turn there and wait for the answer. Each question carries:
 
 1. **What the others do**, from a benchmark (below).
 2. **Your proposal**, built on it and on this product, worded so that "yes" accepts it.
@@ -46,7 +46,7 @@ Competitors are evidence, not a vote. When your proposal departs from what they 
 
 ## Benchmarks
 
-A benchmark is one new agent that answers once.
+A benchmark is one new agent that answers once, from the competitor files.
 
 - The first one takes the feature's theme as a whole, so that later questions find their answer in
   `benchmarks.md`. Start another only for a question that file does not cover.
@@ -55,6 +55,12 @@ A benchmark is one new agent that answers once.
   `benchmarks.md`; the models the setup names.
 - Start each with a fresh context and wait for it. A clarification is a new agent too: the
   competitor files carry what the earlier ones found.
+- When it answers `GAPS`, start one new agent for each competitor it lists, **all in a single message**,
+  on the competitor model the setup names, and wait for them all. Each brief: "follow GAP.md" with the
+  absolute path of [GAP.md](GAP.md), the line for that competitor, and the absolute path of the
+  competitor folder's `README.md`. Then start the benchmark again with the same brief plus "gaps
+  already researched". Only you can start these: an agent often cannot start others.
+- If you cannot start agents at all, follow both files yourself, one competitor at a time.
 - Its answer is short on purpose. The detail is in `benchmarks.md`: read the part a question needs.
 
 Launching this skill is the user's yes to these agents.

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Spec"
+  short_description: "Interview a feature into a spec, with competitor evidence"
+policy:
+  allow_implicit_invocation: false

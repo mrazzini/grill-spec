@@ -1,0 +1,11 @@
+{
+  "name": "grill-spec",
+  "owner": { "name": "Mattia Razzini" },
+  "plugins": [
+    {
+      "name": "grill-spec",
+      "source": "./",
+      "description": "A spec interview where every question arrives with what your competitors do. Guided setup per project."
+    }
+  ]
+}

@@ -6,8 +6,14 @@ disable-model-invocation: true
 
 # Set up Grill Spec
 
-A guided setup. You do the looking, the user does the choosing. Take the steps in order and end each
-one with a single question, your recommended answer first so that "yes" accepts it. When the
+A guided setup. You do the looking, the user does the choosing.
+
+**One step per message.** Steps 1 to 5 each end with a question to the user. Ask it as the last line of
+your message, then **stop: end your turn, call no other tool, do not start the next step**. Only the
+user's reply opens the next step. Never answer for them, not even when the answer looks obvious, and
+write no file before they said yes in step 5.
+
+Take the steps in order. Put your recommended answer in the question, so that "yes" accepts it. When the
 repository already answers a question, say what you found instead of asking. Talk to the user in
 their language and in plain words: they may never have seen this skill. Write the files in the
 language the project's documents are in.
@@ -40,6 +46,7 @@ known it is. An index page or a data sheet does not prove that it can. Spend abo
 a candidate and thirty in all, the most likely ones first.
 
 Keep a note of every fact worth having that you read on the way, with its address: step 5 files it.
+A search result's snippet is a lead, not a source: only a page you opened counts.
 
 Propose three to seven in one table:
 
@@ -55,7 +62,8 @@ Under it, say:
   questions run without a benchmark.
 
 Ask: "Shall I keep these, and is there a product you lose deals to that is missing?" Check any name
-they add the same way.
+they add the same way. Ask too whether they already have notes on these products, here or in another
+project: they save research, and often hold an address that works where yours was refused.
 
 **Done when** the user has approved the list and every entry has one article that you opened
 yourself.
@@ -88,7 +96,8 @@ skill counts for a hand-off only when it is installed.
 
 ## 5. Write
 
-Show the user the files you are about to write, then write them on their yes:
+Tell the user in one line each what the files will hold, then write them on their yes. Prepare no
+drafts anywhere else: a second setup running at the same time could pick them up.
 
 - `docs/agents/grill-spec.md` from [setup.template.md](setup.template.md);
 - `README.md` in the competitor folder from
@@ -99,22 +108,24 @@ Show the user the files you are about to write, then write them on their yes:
   product only where you have seen it here;
 - `.grill-spec/` in `.gitignore`, and the competitor folder too if the user chose that;
 - a pointer in `CLAUDE.md` or `AGENTS.md`, whichever exists, `CLAUDE.md` when both do: "Specs:
-  `/grill-spec`, set up in `docs/agents/grill-spec.md`." Put it with the project's own working rules,
-  where its other instructions about process are;
+  the `grill-spec` skill, set up in `docs/agents/grill-spec.md`." Put it with the project's own working rules,
+  where its other instructions about process are.
 
-Leave the braces and the guidance of the templates out of the files. Keep existing competitor notes: map their sections to the agreed ones and change nothing else
-without asking. Commit nothing.
+Leave the braces and the guidance of the templates out of the files. Keep existing competitor notes:
+map their sections to the agreed ones and change nothing else without asking. Commit nothing.
 
-**Done when** `grep -rn '[{}]'` finds no leftover of a template in any of the files.
+**Done when** `grep -rn '[{}]'` finds no leftover of a template in any of the files, and every path
+they name opens from this project's root.
 
 ## 6. Try it
 
-Offer one trial benchmark on a question about an area with competitors. Say how many agents it starts (one,
-plus one for each competitor with nothing recorded on the subject). On a yes, start it exactly as
-`/grill-spec` does, with the `BENCHMARK.md` of the `grill-spec` skill installed beside this one.
+Offer one trial benchmark on a question about an area with competitors. Say how many agents it starts:
+one, or two plus one for each competitor whose notes do not answer it yet. On a yes, run it exactly as
+*Benchmarks* in the `SKILL.md` of the `grill-spec` skill says; it is installed beside this one.
 
 Show the answer and ask whether it would have helped them decide. If it would not, find out whether
 the competitors, their areas or the sections are wrong, and go back to that step.
 
-Finish with the files written, that they are uncommitted, and the first command to try:
-`/grill-spec <issue or idea>`.
+Finish with the files written, that they are uncommitted, and the first command to try, spelled
+as this agent calls it: `/grill-spec`, `/grill-spec:grill-spec` as a Claude Code plugin,
+`$grill-spec` in Codex, `@grill-spec` in OpenCode.

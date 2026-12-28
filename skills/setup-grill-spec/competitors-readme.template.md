@@ -25,6 +25,7 @@ across products. A section with nothing known keeps its title and says so.
   this project go in the reply to the session, not here.
 - The source is the public web: the vendor's documentation, release notes, product pages, public
   talks. Every claim carries its source link and the month it was checked: `[page, 2026-01](url)`.
+  Only a page that was opened is a source; a search result's snippet is not.
   Mark a conclusion that no page states as "Inferred".
 - Read the file before searching: its Sources, its Not found and the sections the question touches,
   found with `grep -n`. Answer from it when it covers the question from a source within the
