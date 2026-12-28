@@ -6,8 +6,8 @@ You bring a feature. An agent asks you one question at a time. Each question com
 other products in your market handle that point, and with a proposal you can accept with "yes". At
 the end you have a spec that another agent, or a colleague, can build from alone.
 
-> **Status: 0.1, early.** The setup and its trial benchmark have run from start to finish on two real
-> projects. A full interview has not. What changed is in the [changelog](CHANGELOG.md).
+> **Status: 0.1, early.** Tried on three real projects, business software and a consumer app. What
+> changed is in the [changelog](CHANGELOG.md).
 
 ## How it works
 
@@ -19,7 +19,9 @@ the end you have a spec that another agent, or a colleague, can build from alone
 4. **The notes stay.** Each competitor has one file in your repository. Every claim has its source
    and the month it was checked, and what nobody documents is written down too. The next feature
    starts from there.
-5. **You get a spec**, plus the glossary terms and decision records settled on the way.
+5. **You see it before it is specified.** When the feature has a screen, the agent draws it in your
+   product's style, and you click through it and correct it.
+6. **You get a spec**, plus the glossary terms and decision records settled on the way.
 
 ## Install
 
@@ -68,8 +70,8 @@ Choose one way per agent: with both you get every skill twice.
 
 | Agent | Installs | Setup run to the end | Interview |
 |---|---|---|---|
-| Claude Code | yes | yes | not yet |
-| Codex | yes | the first two steps | not yet |
+| Claude Code | yes | yes | yes, on one feature |
+| Codex | yes | yes, except the trial benchmark | not yet |
 | OpenCode | yes | not yet | not yet |
 | Antigravity | files land in the right folder | not yet | not yet |
 
@@ -80,7 +82,7 @@ Tried it somewhere else? Please open an issue and say how it went.
 - **It costs tokens.** In our tests on Claude Opus, at API list prices, the setup came to 3 to 5 US
   dollars for five or six competitors, and a benchmark that had to research several of them to 2 or 3.
   A question the notes already answer costs far less.
-- **Use a capable model.** The setup is a conversation in six steps. A small model may rush through it.
+- **Use a capable model.** The setup is a short conversation. A small model may rush through it.
 - **It searches the web.** The agents are told to keep your project's name, customers and unreleased
   plans out of their searches. That is an instruction, not a technical barrier.
 - **The notes can be sensitive.** They show what others have and you do not. The setup offers to

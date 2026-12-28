@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.3
+
+- The setup is three short questions instead of six long steps. It decides what has an obvious answer,
+  and puts the detail in the files.
+- The interview draws. When a feature has a screen, you get a sketch in your product's own style that you
+  can click, and the spec waits for your yes on it.
+- Questions are capped at 80 words, in the interview too.
+- The setup checks that competitor notes meant to stay out of git really are ignored.
+
 ## 0.1.2
 
 - The setup works for consumer apps too. It used to reject a competitor without a help centre, which

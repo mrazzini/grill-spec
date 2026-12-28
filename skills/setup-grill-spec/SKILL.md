@@ -6,45 +6,40 @@ disable-model-invocation: true
 
 # Set up Grill Spec
 
-A guided setup. You do the looking, the user does the choosing.
+A guided setup: **three short questions, then the files**. You do the work and take the decisions that
+have an obvious answer; the user corrects you.
 
-**One step per message.** Steps 1 to 5 each end with a question to the user. Ask it as the last line of
-your message, then **stop: end your turn, call no other tool, do not start the next step**. Only the
-user's reply opens the next step, and it opens it at once: do that step's work in the same turn, to its
-end, without asking whether to go on. Never answer for them, not even when the answer looks obvious, and
-write no file before they said yes in step 5.
+## How to talk
 
-Take the steps in order. Put your recommended answer in the question, so that "yes" accepts it. When the
-repository already answers a question, say what you found instead of asking. Talk to the user in
-their language and in plain words: they may never have seen this skill. Write the files in the
-language the project's documents are in.
+- **Say little.** The user reads each message in half a minute: at most 80 words, plus the one table of
+  question 2. No account of what you read, how you searched or what the skill's rules are. Everything
+  else goes in the files, and "details" from the user brings it out.
+- **One question per message, as its last line, worded so that "yes" accepts it.** When your agent has a
+  tool that shows choices to click, ask with it, your recommendation first.
+- **Then stop**: end your turn, call no other tool. The reply opens the next part at once: do its work to
+  the end without asking whether to go on. Never answer for the user, and write no file before question
+  3 is answered.
+- Plain words, in the user's language. The files are in the language of the project's documents.
 
-If `docs/agents/grill-spec.md` exists, this is a change: show the current settings, ask what to
-change, and take only the steps that touches.
+If `docs/agents/grill-spec.md` exists, this is a change: ask what to change and do only that.
 
-Tell the user in two sentences what the setup produces and that nothing is written before step 5.
+## Question 1: the product
 
-## 1. The product
+Find out what the product does. The menu or route files and a requirements document say it best; then
+`AGENTS.md` / `CLAUDE.md`, the glossary and the README. Note its **areas**: five to ten parts a user would
+name, merging those that the same competitors cover. They decide which competitors a question goes to.
 
-Find out what the product does. The menu or route files and a requirements document, where there is
-one, say it best; then `AGENTS.md` / `CLAUDE.md`, the glossary and the README. Leave a file that
-turns out to be a build log or developer rules.
+Say in one or two sentences what it is and who it is for, and the areas in one line. Ask: "Right? And
+what would your users use instead today? A name or two, or none: I look for the rest."
 
-Say back in three or four lines: what it is, who uses it, who pays for it, and its **areas**: five to
-ten parts a user would name. They decide which competitors a question goes to, so merge parts that
-the same competitors cover.
+## Question 2: the competitors
 
-Ask: "Is this right, and what would your users use instead of this product today? One or two names are
-enough, or none: I look for the rest."
-
-**Done when** the user has confirmed the description and the list of areas.
-
-## 2. The competitors
+Say in one line that you are looking and that it takes a few minutes. Then do all of this silently.
 
 **Collect names, in three ways.** Search with the category's words only; the project's name, its
 customers and its unreleased plans stay out of every query.
 
-- the names the user gave in step 1;
+- the names the user gave;
 - the category: products that serve the same users for the same job, and "alternatives to" each strong
   name;
 - the users: forums, reviews and comparison lists where they say what they use. A product they keep
@@ -73,90 +68,66 @@ those answer the questions later. So:
   light one is better known. Old or plain-looking software with a full public manual is worth a place;
 - leave out the unreadable, and a light one with no sign of real use.
 
-Keep a note of every fact worth having that you read on the way, with its address: step 5 files it.
+Keep a note of every fact worth having, with its address, and of what you left out and why: they go in the
+files.
 
-Propose three to seven in one table:
+Show three to seven, nothing but this:
 
-| Competitor | Why it belongs | Sign of real use | Areas it covers | How it can be read |
-|---|---|---|---|---|
+| Competitor | Why it matters to you |
+|---|---|
+| [name](a page you opened) | {at most twelve words: the overlap, or the sign of real use} |
 
-Under it, say:
+Under it, one line each and only when it is so: the best-known product you left out, with the reason; the
+areas nobody covers; that these are apps without manuals, so the notes will say more about what they
+offer than about their exact rules.
 
-- **left out**: up to ten, the most used first, each with its reason, and how many more you saw. Keep
-  "needs an account", "nothing found" and "could not be reached from here" apart: the user can check
-  the last one in their own browser;
-- **not covered**: the areas no candidate covers. Propose a product from a neighbouring category when
-  one does that part well. Otherwise leave the area uncovered: it goes in the setup, and its
-  questions run without a benchmark;
-- when most are light: that the notes will say what these products offer and what their users think of
-  it, and less about exact rules, and that a short try of the app by the user fills that in best.
+Ask: "Keep these? Add or drop any by name, and tell me if you already have notes on them." Check a name
+they add in the same turn, then show the table again and say what changed.
 
-Ask: "Shall I keep these, and is one missing that your users use?" Check any name they add the same
-way, in the same turn. Ask too whether they already have notes on these products, here or in another
-project: they save research, and often hold an address that works where yours was refused.
+## Question 3: the settings
 
-Show the whole table again whenever the list changes, and say which one left it and why.
+Decide everything else yourself.
 
-**Done when** the user has approved the list and every entry is documented or light.
+- **What to compare**: the fixed sections of [competitors-readme.template.md](competitors-readme.template.md)
+  and four to eight of your own in the middle, from the areas. Areas always discussed together share one.
+- **How they work**: look at the git remote, the default branch, the issue tracker, a glossary, a folder of
+  decision records, the installed skills, the languages in the interface. Fill every row of
+  [setup.template.md](setup.template.md) with what you found, else its default. A folder counts as the
+  decision records' home only when each of its files holds one decision; a skill counts only when it is
+  installed, and for mockups only when it builds something to look at: one that gives design advice does not.
+- **Competitor notes in git**: they record what the others have and this product does not. "no" when the
+  repository is public or may become so.
 
-## 3. What to compare
+Show at most five lines: the sections by name; where specs go; whether the notes stay out of git and why;
+and the rows you had to guess. The rest is in the file. Ask: "Shall I write the files with these?"
 
-Every competitor file has the same sections, so that one heading compares across all of them. Take
-the fixed ones from [competitors-readme.template.md](competitors-readme.template.md) and propose
-four to eight in the middle, from the areas of step 1, each with a line on what goes in it. Areas
-that are always discussed together share a section.
-
-**Done when** the user has approved the sections.
-
-## 4. How you work
-
-Look first: the git remote, the default branch, the issue tracker in use, a glossary, a folder of
-decision records, installed skills that build from a spec or make mockups, languages in the interface.
-
-Then fill the **Way of working** and **Hand-offs** tables of [setup.template.md](setup.template.md).
-Each row there says what it holds and its default. Show all the rows, marking each as *found*,
-*default* or *my guess*, and ask: "Anything to change? The guesses are the ones to check."
-
-Below the tables, point out **Competitor notes in git**: the notes record what the others have and
-this product does not. Recommend "no" when the repository is public or may become so.
-
-A folder counts as the decision records' home only when each of its files holds one decision. A
-skill counts for a hand-off only when it is installed.
-
-**Done when** no row is empty and the user has seen every guess.
-
-## 5. Write
-
-Tell the user in one line each what the files will hold, then write them on their yes. Prepare no
-drafts anywhere else: a second setup running at the same time could pick them up.
+## Write
 
 - `docs/agents/grill-spec.md` from [setup.template.md](setup.template.md);
 - `README.md` in the competitor folder from
   [competitors-readme.template.md](competitors-readme.template.md);
-- one file per competitor with every section title in order. File what you read in step 2 under its
-  section, each claim with its source and month; what you looked for and could not read goes in
-  **Not found**. A section with nothing says "Nothing recorded yet.". Name a counterpart in this
-  product only where you have seen it here;
-- `.grill-spec/` in `.gitignore`, and the competitor folder too if the user chose that;
-- a pointer in `CLAUDE.md` or `AGENTS.md`, whichever exists, `CLAUDE.md` when both do: "Specs:
-  the `grill-spec` skill, set up in `docs/agents/grill-spec.md`." Put it with the project's own working rules,
-  where its other instructions about process are.
+- one file per competitor with every section title in order. File what you read under its section, each
+  claim with its source and month; what you looked for and could not read goes in **Not found**. A
+  section with nothing says "Nothing recorded yet.". Name a counterpart in this product only where you
+  have seen it here;
+- `.grill-spec/` in `.gitignore`, **and the competitor folder on its own line when its notes stay out of
+  git**;
+- a pointer in `CLAUDE.md` or `AGENTS.md`, whichever exists, `CLAUDE.md` when both do: "Specs: the
+  `grill-spec` skill, set up in `docs/agents/grill-spec.md`." Put it with the project's own working rules.
 
-Leave the braces and the guidance of the templates out of the files. Keep existing competitor notes:
-map their sections to the agreed ones and change nothing else without asking. Commit nothing.
+Prepare no drafts anywhere else. Leave the braces and the guidance of the templates out of the files. Keep
+existing competitor notes: map their sections to the agreed ones and change nothing else without asking.
+Commit nothing.
 
-**Done when** `grep -rn '[{}]'` finds no leftover of a template in any of the files, and every path
-they name opens from this project's root.
+**Check before you say it is done**: `grep -rn '[{}]'` finds no leftover of a template; every path the
+files name opens from this project's root; and when the notes stay out of git,
+`git check-ignore <competitor folder>/README.md` prints the path.
 
-## 6. Try it
+Then finish, in three lines: it is ready and uncommitted; the first command to try, spelled as this agent
+calls it (`/grill-spec`, `/grill-spec:grill-spec` as a Claude Code plugin, `$grill-spec` in Codex,
+`$grill-spec:grill-spec` as a Codex plugin, `@grill-spec` in OpenCode); and an offer: "Give me one question
+you are facing, and I'll show you what the others do." Say how many agents that can start: two, plus one
+for each competitor.
 
-Offer one trial benchmark on a question about an area with competitors. Say how many agents it starts:
-one, or two plus one for each competitor whose notes do not answer it yet. On a yes, run it exactly as
-*Benchmarks* in the `SKILL.md` of the `grill-spec` skill says; it is installed beside this one.
-
-Show the answer and ask whether it would have helped them decide. If it would not, find out whether
-the competitors, their areas or the sections are wrong, and go back to that step.
-
-Finish with the files written, that they are uncommitted, and the first command to try, spelled
-as this agent calls it: `/grill-spec`, `/grill-spec:grill-spec` as a Claude Code plugin,
-`$grill-spec` in Codex, `@grill-spec` in OpenCode.
+When they give one, run it as *Benchmarks* in the `SKILL.md` of the `grill-spec` skill says; it is
+installed beside this one. Show the answer in at most 120 words.

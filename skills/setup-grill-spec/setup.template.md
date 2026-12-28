@@ -42,4 +42,4 @@ Read by `/grill-spec`. Edit it by hand, or run `/setup-grill-spec` again.
 | When | Use |
 |---|---|
 | The spec is approved | {the installed skill or command that builds from a spec. Default: "nothing"} |
-| A screen needs a mockup | {the installed skill. Default: "nothing"} |
+| A screen needs a mockup | {an installed skill that builds mockups. Default: "the built-in sketch"} |
