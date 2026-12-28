@@ -60,6 +60,7 @@ Choose one way per agent: with both you get every skill twice.
 | Claude Code | `/setup-grill-spec` | `/grill-spec <idea>` |
 | Claude Code, as a plugin | `/grill-spec:setup-grill-spec` | `/grill-spec:grill-spec <idea>` |
 | Codex | `$setup-grill-spec` | `$grill-spec <idea>` |
+| Codex, as a plugin | `$grill-spec:setup-grill-spec` | `$grill-spec:grill-spec <idea>` |
 | OpenCode | `@setup-grill-spec` | `@grill-spec <idea>` |
 | Antigravity | `/setup-grill-spec` | `/grill-spec <idea>` |
 
@@ -68,7 +69,7 @@ Choose one way per agent: with both you get every skill twice.
 | Agent | Installs | Setup run to the end | Interview |
 |---|---|---|---|
 | Claude Code | yes | yes | not yet |
-| Codex | yes | not yet | not yet |
+| Codex | yes | the first two steps | not yet |
 | OpenCode | yes | not yet | not yet |
 | Antigravity | files land in the right folder | not yet | not yet |
 
@@ -84,8 +85,9 @@ Tried it somewhere else? Please open an issue and say how it went.
   plans out of their searches. That is an instruction, not a technical barrier.
 - **The notes can be sensitive.** They show what others have and you do not. The setup offers to
   keep them out of git, and recommends it for a public repository.
-- **It reads public documentation only.** Competitors that hide theirs behind a login make poor
-  entries.
+- **It reads public pages only.** Business software often has a public manual, and the answers are
+  exact. Small consumer apps mostly have a store page, release notes and reviews: you learn what they
+  offer and what their users complain about, less how they work inside. Trying them yourself helps.
 
 ## What it writes in your project
 

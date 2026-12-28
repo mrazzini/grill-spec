@@ -27,6 +27,11 @@ across products. A section with nothing known keeps its title and says so.
   talks. Every claim carries its source link and the month it was checked: `[page, 2026-01](url)`.
   Only a page that was opened is a source; a search result's snippet is not.
   Mark a conclusion that no page states as "Inferred".
+- A product marked *light* in the setup has no help centre. Read its site, store pages, release notes,
+  blog, public source code and reviews. The maker's words say what it offers. Reviews and forums say what
+  users think: write "users say" and how many you read, never as a rule of the product.
+- When the user tries the product and reports what they saw, that is a source too:
+  `[tried by hand, version, 2026-01]`.
 - Read the file before searching: its Sources, its Not found and the sections the question touches,
   found with `grep -n`. Answer from it when it covers the question from a source within the
   freshness limit of the setup. Otherwise search, write what you found into its section, then

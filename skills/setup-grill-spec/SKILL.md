@@ -10,7 +10,8 @@ A guided setup. You do the looking, the user does the choosing.
 
 **One step per message.** Steps 1 to 5 each end with a question to the user. Ask it as the last line of
 your message, then **stop: end your turn, call no other tool, do not start the next step**. Only the
-user's reply opens the next step. Never answer for them, not even when the answer looks obvious, and
+user's reply opens the next step, and it opens it at once: do that step's work in the same turn, to its
+end, without asking whether to go on. Never answer for them, not even when the answer looks obvious, and
 write no file before they said yes in step 5.
 
 Take the steps in order. Put your recommended answer in the question, so that "yes" accepts it. When the
@@ -31,42 +32,72 @@ turns out to be a build log or developer rules.
 
 Say back in three or four lines: what it is, who uses it, who pays for it, and its **areas**: five to
 ten parts a user would name. They decide which competitors a question goes to, so merge parts that
-the same competitors cover. Ask what is wrong or missing.
+the same competitors cover.
+
+Ask: "Is this right, and what would your users use instead of this product today? One or two names are
+enough, or none: I look for the rest."
 
 **Done when** the user has confirmed the description and the list of areas.
 
 ## 2. The competitors
 
-Search the web for products that serve the same users for the same job. Search with the category's
-words only; the project's name, its customers and its unreleased plans stay out of every query.
+**Collect names, in three ways.** Search with the category's words only; the project's name, its
+customers and its unreleased plans stay out of every query.
 
-Then check each candidate: open its documentation or help centre, and one article that describes how
-a feature behaves. A competitor whose behaviour cannot be read is of little use here, however well
-known it is. An index page or a data sheet does not prove that it can. Spend about three requests on
-a candidate and thirty in all, the most likely ones first.
+- the names the user gave in step 1;
+- the category: products that serve the same users for the same job, and "alternatives to" each strong
+  name;
+- the users: forums, reviews and comparison lists where they say what they use. A product they keep
+  naming goes on the list even when no search for the category shows it.
+
+**Rank them by what the users really choose**, then by how much they overlap. Signs of real use are
+the names in those discussions, the number of ratings, customers named, and updates in the last year.
+A new product with a perfect overlap and no users ranks below the one everybody mentions.
+
+**Then see how each one can be read**, the most likely first, about three requests each and thirty in
+all. Open the page: a search result is a lead, not a source, whatever it quotes. Link only to pages
+you opened.
+
+- **documented**: a help centre or manual, and you opened one article that describes how a feature
+  behaves. Usual in business software.
+- **light**: no such article after one search for "<product> help centre, manual, user guide", which
+  often sit at an address the product's site does not link. But you opened two of these, one of them the maker's own: site, store
+  page, release notes, blog, source code, reviews. Usual in consumer apps.
+- **unreadable**: neither.
+
+The list needs both: products the users choose, and products whose behaviour can be read, because
+those answer the questions later. So:
+
+- being light is never a reason to leave out a product that the users choose;
+- a documented product in real use goes before a light one that covers the same areas, even when the
+  light one is better known. Old or plain-looking software with a full public manual is worth a place;
+- leave out the unreadable, and a light one with no sign of real use.
 
 Keep a note of every fact worth having that you read on the way, with its address: step 5 files it.
-A search result's snippet is a lead, not a source: only a page you opened counts.
 
 Propose three to seven in one table:
 
-| Competitor | Why it belongs | Areas it covers | What can be read without an account |
-|---|---|---|---|
+| Competitor | Why it belongs | Sign of real use | Areas it covers | How it can be read |
+|---|---|---|---|---|
 
 Under it, say:
 
-- **left out**, each with its reason. Keep "needs an account", "nothing found" and "could not be
-  reached from here" apart: the user can check the last one in their own browser;
+- **left out**: up to ten, the most used first, each with its reason, and how many more you saw. Keep
+  "needs an account", "nothing found" and "could not be reached from here" apart: the user can check
+  the last one in their own browser;
 - **not covered**: the areas no candidate covers. Propose a product from a neighbouring category when
   one does that part well. Otherwise leave the area uncovered: it goes in the setup, and its
-  questions run without a benchmark.
+  questions run without a benchmark;
+- when most are light: that the notes will say what these products offer and what their users think of
+  it, and less about exact rules, and that a short try of the app by the user fills that in best.
 
-Ask: "Shall I keep these, and is there a product you lose deals to that is missing?" Check any name
-they add the same way. Ask too whether they already have notes on these products, here or in another
+Ask: "Shall I keep these, and is one missing that your users use?" Check any name they add the same
+way, in the same turn. Ask too whether they already have notes on these products, here or in another
 project: they save research, and often hold an address that works where yours was refused.
 
-**Done when** the user has approved the list and every entry has one article that you opened
-yourself.
+Show the whole table again whenever the list changes, and say which one left it and why.
+
+**Done when** the user has approved the list and every entry is documented or light.
 
 ## 3. What to compare
 

@@ -1,6 +1,6 @@
 {
   "name": "grill-spec",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A spec interview where every question arrives with what your competitors do. Guided setup per project.",
   "license": "MIT",
   "keywords": ["spec", "interview", "competitors", "benchmark", "grilling", "product"]

@@ -10,9 +10,9 @@ Read by `/grill-spec`. Edit it by hand, or run `/setup-grill-spec` again.
 
 ## Competitors
 
-| Competitor | File | Areas | Why it is here |
-|---|---|---|---|
-| {name} | `{Name}.md` | {names from the list above, exactly as written there} | {one line} |
+| Competitor | File | Areas | Read from | Why it is here |
+|---|---|---|---|---|
+| {name} | `{Name}.md` | {names from the list above, exactly as written there} | {documented, or light} | {one line} |
 
 **Not covered**: {areas no competitor covers, or "none"}. Questions about them run without a benchmark.
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2
+
+- The setup works for consumer apps too. It used to reject a competitor without a help centre, which
+  threw out the products people really use in crowded markets.
+- It asks which products you already know, reads where users say what they use, and ranks by real use
+  before overlap.
+- It shows the whole list again after each change, and says what left it.
+
 ## 0.1.1
 
 - Installs in Codex, OpenCode and Antigravity as well as Claude Code, and the README says how to

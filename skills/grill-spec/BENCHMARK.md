@@ -25,7 +25,8 @@ once, as your final message.
    question: for each competitor what it does, the section of its file that holds it, and whether a
    source states it, you infer it, or it is not documented.
 7. Answer in at most 250 words: the pattern across the competitors, one line for each that departs
-   from it, what nobody documents, then the heading you wrote. Facts only: the proposal is the
+   from it, what nobody documents, then the heading you wrote. When it
+   rests on products marked *light*, say so, and name the one thing worth trying by hand in one of them. Facts only: the proposal is the
    interviewer's.
 
 Commit nothing: the competitor files stay modified in the working tree.
